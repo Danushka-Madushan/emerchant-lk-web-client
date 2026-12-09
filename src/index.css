@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --bg-canvas: #f4f7fb;
+  --bg-surface: #ffffff;
+  --bg-surface-subtle: #f8fafc;
+  --bg-accent-soft: #eff6ff;
+  --bg-accent-muted: #dbeafe;
+  --text-primary: #0a2540;
+  --text-secondary: #425466;
+  --text-muted: #697386;
+  --brand-primary: #2563eb;
+  --brand-hover: #1d4ed8;
+  --border-subtle: #e2e8f0;
+  --border-cool: #dce5f2;
+}
+
+:where(a:any-link, button, input, select, textarea):focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
